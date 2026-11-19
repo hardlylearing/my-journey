@@ -1,0 +1,7 @@
+*.o
+*.out
+a.out
+hello
+build/
+__pycache__/
+.venv/
